@@ -1,0 +1,21 @@
+======================================
+       SMART ENERGY METER TEST
+======================================
+Voltage     = 230 V
+Current     = 2 A
+Power       = 460 W
+Energy      = 0 Wh
+Overload    = 0
+--------------------------------------
+Voltage     = 230 V
+Current     = 10 A
+Power       = 2300 W
+Energy      = 0 Wh
+Overload    = 0
+--------------------------------------
+Voltage     = 230 V
+Current     = 25 A
+Power       = 5750 W
+Energy      = 0 Wh
+Overload    = 1
+======================================
